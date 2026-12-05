@@ -1,0 +1,11 @@
+{
+  "name": "nook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-catalog.mjs",
+    "sync:watch": "node scripts/sync-catalog.mjs --watch",
+    "sync:check": "node scripts/sync-catalog.mjs --check",
+    "sync:dry": "node scripts/sync-catalog.mjs --dry-run"
+  }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Nook — biblioteca pessoal de wallpapers.">
+  <title>Nook — biblioteca de wallpapers</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="layout">
+      <h1 class="brand">Galery Wallpapers</h1>
+    </div>
+  </header>
+
+  <main id="conteudo" class="layout site-main" tabindex="-1">
+    <p id="feedback" class="sr-only" role="status" aria-live="polite"></p>
+
+    <div id="app" class="app" aria-busy="true">
+      <p class="state">Carregando catálogo…</p>
+    </div>
+
+    <section id="origem-file" class="panel panel--error" aria-labelledby="titulo-origem" hidden>
+      <h2 class="panel__title" id="titulo-origem">Abra o Nook por um servidor HTTP</h2>
+      <p>Os dados são carregados com <code>fetch</code> de arquivos JSON, e o navegador bloqueia essa operação em endereços <code>file://</code>.</p>
+      <pre class="panel__code"><code>python3 -m http.server 8000</code></pre>
+      <p class="panel__hint">Depois de servir a pasta do projeto, acesse http://localhost:8000/ no navegador.</p>
+    </section>
+
+    <noscript>
+      <section class="panel panel--error" aria-labelledby="titulo-js">
+        <h2 class="panel__title" id="titulo-js">JavaScript desativado</h2>
+        <p>O Nook precisa de JavaScript para carregar o catálogo. Ative-o neste navegador e recarregue a página.</p>
+      </section>
+    </noscript>
+  </main>
+  <script src="assets/js/boot-guard.js"></script>
+</body>
+</html>
