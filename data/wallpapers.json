@@ -43,19 +43,16 @@
   {
     "id": "bg1",
     "thumbnail": "wallpapers/BG1.jpg",
-    "original": "wallpapers/BG1.jpg",
-    "resolution": "3840x2160"
+    "original": "wallpapers/BG1.jpg"
   },
   {
     "id": "background",
     "thumbnail": "wallpapers/background.jpg",
-    "original": "wallpapers/background.jpg",
-    "resolution": "1920x1080"
+    "original": "wallpapers/background.jpg"
   },
   {
     "id": "wallhaven-1k6ljv",
     "thumbnail": "wallpapers/wallhaven-1k6ljv.jpg",
-    "original": "wallpapers/wallhaven-1k6ljv.jpg",
-    "resolution": "4088x2300"
+    "original": "wallpapers/wallhaven-1k6ljv.jpg"
   }
 ]
