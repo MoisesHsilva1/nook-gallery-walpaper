@@ -8,37 +8,36 @@
   {
     "id": "ink-forest-village",
     "thumbnail": "wallpapers/1qdk61.png",
-    "original": "wallpapers/1qdk61.png",
-    "resolution": "1920x1080"
+    "original": "wallpapers/1qdk61.png"
   },
   {
     "id": "black-sand-beach",
     "thumbnail": "wallpapers/gruvbox_beach.png",
-    "original": "wallpapers/gruvbox_beach.png",
-    "resolution": "1920x1080"
+    "original": "wallpapers/gruvbox_beach.png"
   },
   {
     "id": "great-wave-study",
     "thumbnail": "wallpapers/background(1).jpg",
-    "original": "wallpapers/background(1).jpg",
-    "resolution": "4334x2990"
+    "original": "wallpapers/background(1).jpg"
   },
   {
     "id": "sequoia-sunrise",
     "thumbnail": "wallpapers/15-Sequoia-Sunrise.png",
-    "original": "wallpapers/15-Sequoia-Sunrise.png",
-    "resolution": "3840x2160"
+    "original": "wallpapers/15-Sequoia-Sunrise.png"
   },
   {
     "id": "10-12-6k",
     "thumbnail": "wallpapers/10-12-6k.jpg",
-    "original": "wallpapers/10-12-6k.jpg",
-    "resolution": "6016x3384"
+    "original": "wallpapers/10-12-6k.jpg"
   },
   {
     "id": "wallhaven-zp2x5g",
     "thumbnail": "wallpapers/wallhaven-zp2x5g.jpg",
-    "original": "wallpapers/wallhaven-zp2x5g.jpg",
-    "resolution": "3400x1657"
+    "original": "wallpapers/wallhaven-zp2x5g.jpg"
+  },
+  {
+    "id": "image",
+    "thumbnail": "wallpapers/image.png",
+    "original": "wallpapers/image.png"
   }
 ]
